@@ -11,9 +11,9 @@ let row = "";
 // output
 console.log("Times Table from 1 to 12: ");
 
-// loop through the numbers 1 to 12 for the columns
+// Loop through the numbers 1 to 12 for the columns
 for (let rowVariable = 1; rowVariable <= 12; rowVariable++) {
-  // loop through the numbers 1 to 12 for the columns
+  // Loop through the numbers 1 to 12 for the columns
   for (let columnVariable = 1; columnVariable <= 12; columnVariable++) {
     // Calculate the product and format it to align properly
     row += (rowVariable * columnVariable).toString().padStart(4, ' ');
